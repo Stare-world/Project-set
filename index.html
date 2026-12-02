@@ -155,7 +155,7 @@
   });
   const count = document.querySelectorAll('.group .row').length;
   document.getElementById('count').textContent = count;
-  document.getElementById('updated').textContent = new Date().toISOString().slice(0, 10);
+  document.getElementById('updated').textContent = new Date().toLocaleDateString('sv-SE');
 </script>
 </body>
 </html>
