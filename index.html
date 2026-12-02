@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Stare-world · 项目索引</title>
+<meta name="description" content="个人项目索引：Chrome 扩展、GEMM 性能实验、系统编程作业、小程序与在线作品。" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="rail"><span>STARE-WORLD</span><span>PROJECT INDEX</span><span id="rail-date">2026</span></div>
+
+<div class="page">
+  <header class="head">
+    <div>
+      <p class="eyebrow">PROJECT INDEX / 项目索引</p>
+      <h1>做过的东西，<br>都放在这里。</h1>
+    </div>
+    <div class="head-meta">
+      <p>收录 <b id="count">0</b> 个项目：主力项目、课程实验、在线作品与存档。</p>
+      <a class="gh" href="https://github.com/Stare-world" target="_blank" rel="noopener">github.com/Stare-world ↗</a>
+    </div>
+  </header>
+
+  <section class="group" data-title="主力项目">
+    <h2 class="group-title"><span>01</span>主力项目</h2>
+
+    <article class="row" data-status="在线">
+      <span class="no">01</span>
+      <div class="body">
+        <h3>图提取 · ImageGrab<span class="type">Chrome 扩展 · MV3</span></h3>
+        <p>电商详情页一键提取图片，画廊勾选后批量下载为 PNG；内置本机 OCR 识别商品截图文字，并提供 1688 选品研究台：榜单分页采集（最多 1000 条）、货源报价对比、认证核验、CSV 与 ZIP 导出。</p>
+        <ul class="tags"><li>JavaScript</li><li>Manifest V3</li><li>tesseract OCR</li><li>chrome.downloads</li></ul>
+        <div class="links">
+          <a href="https://stare-world.github.io/ImageGrab/" target="_blank" rel="noopener">在线官网 ↗</a>
+          <a href="https://github.com/Stare-world/ImageGrab" target="_blank" rel="noopener">仓库 ↗</a>
+          <a href="https://stare-world.github.io/ImageGrab/downloads/imagegrab.zip" target="_blank" rel="noopener">下载插件 ↗</a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" data-title="课程与实验">
+    <h2 class="group-title"><span>02</span>课程与实验</h2>
+
+    <article class="row">
+      <span class="no">02</span>
+      <div class="body">
+        <h3>Test_Gemm<span class="type">C · 性能实验</span></h3>
+        <p>在 Apple M3 上学习高性能 GEMM：单文件 <code>gemm.c</code> + Makefile 编译，配套 HTML 基准测试页与 <code>results.csv</code> / <code>threads.csv</code>，记录不同矩阵尺寸与线程数下的耗时。</p>
+        <ul class="tags"><li>C</li><li>GEMM</li><li>多线程</li><li>Mac M3</li></ul>
+        <div class="links"><a href="https://github.com/Stare-world/Test_Gemm" target="_blank" rel="noopener">仓库 ↗</a></div>
+      </div>
+    </article>
+
+    <article class="row">
+      <span class="no">03</span>
+      <div class="body">
+        <h3>ZcfShell<span class="type">C++ · 课程作业</span></h3>
+        <p>Unix/Linux 体系编程课程作业：用组合模式抽象命令执行，<code>ExecutableTask</code> 负责单条命令，<code>CompositeTask</code> 负责串接，<code>BuiltinTask</code> 处理内建命令，Makefile 构建。</p>
+        <ul class="tags"><li>C++</li><li>组合模式</li><li>Shell</li></ul>
+        <div class="links"><a href="https://github.com/Stare-world/ZcfShell" target="_blank" rel="noopener">仓库 ↗</a></div>
+      </div>
+    </article>
+
+    <article class="row">
+      <span class="no">04</span>
+      <div class="body">
+        <h3>血糖管理小程序 managea<span class="type">微信小程序</span></h3>
+        <p>记录血糖与用药的微信小程序：<code>pages/</code> 多页结构、<code>app.json</code> 路由与 <code>utils/</code> 数据工具，面向日常自测与趋势查看。</p>
+        <ul class="tags"><li>JavaScript</li><li>微信小程序</li></ul>
+        <div class="links"><a href="https://github.com/Stare-world/managea" target="_blank" rel="noopener">仓库 ↗</a></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" data-title="在线作品">
+    <h2 class="group-title"><span>03</span>在线作品</h2>
+
+    <article class="row">
+      <span class="no">05</span>
+      <div class="body">
+        <h3>今日待办<span class="type">零代码平台 · 秒哒</span></h3>
+        <p>用一句话描述需求生成的待办网页：优先级标记、勾选完成、按状态筛选、剩余项统计、本地保存。零代码平台“从 0 到 1”的练手作品。</p>
+        <ul class="tags"><li>秒哒</li><li>零代码</li></ul>
+        <div class="links"><a href="https://app-g745n59qf0u9.miaoda.online" target="_blank" rel="noopener">在线访问 ↗</a></div>
+      </div>
+    </article>
+
+    <article class="row">
+      <span class="no">06</span>
+      <div class="body">
+        <h3>净印 · 图片水印助手<span class="type">Bolt 生成 · LSB 隐写</span></h3>
+        <p>两个标签页：可见水印（文字/图片、透明度、旋转、平铺）与隐藏水印——把文本按 UTF-8 字节写入 RGB 最低位，带魔数、长度与 CRC32 校验，支持密钥与原始像素读取。</p>
+        <ul class="tags"><li>Bolt</li><li>Canvas</li><li>LSB 隐写</li></ul>
+        <div class="links"><a href="https://image-watermark-and-x5o3.bolt.host" target="_blank" rel="noopener">在线访问 ↗</a></div>
+      </div>
+    </article>
+
+    <article class="row">
+      <span class="no">07</span>
+      <div class="body">
+        <h3>拾词 · 背单词<span class="type">原生 JS · 本地运行</span></h3>
+        <p>词库 + 今日队列 + 翻卡复习：认识则间隔翻倍（1→2→4→8→16→30 天），不认识回到 1 天；统计连续天数、正确率与队列剩余，数据存 localStorage。</p>
+        <ul class="tags"><li>原生 JS</li><li>间隔重复</li><li>localStorage</li></ul>
+        <div class="links"><span class="muted">本地运行（未公开部署）</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="group" data-title="站点与存档">
+    <h2 class="group-title"><span>04</span>站点与存档</h2>
+
+    <article class="row">
+      <span class="no">08</span>
+      <div class="body">
+        <h3>NotionNext 博客<span class="type">Next.js · 静态博客</span></h3>
+        <p>基于 Next.js + Notion API 的静态博客方案，内容在 Notion 里写、站点自动构建，支持多种部署方式。</p>
+        <ul class="tags"><li>Next.js</li><li>Notion API</li></ul>
+        <div class="links"><a href="https://github.com/Stare-world/NotionNext" target="_blank" rel="noopener">仓库 ↗</a></div>
+      </div>
+    </article>
+
+    <article class="row">
+      <span class="no">09</span>
+      <div class="body">
+        <h3>个人博客 Stare-world.github.io<span class="type">GitHub Pages</span></h3>
+        <p>早期的 GitHub Pages 博客仓库，用来放零散笔记与页面实验。</p>
+        <ul class="tags"><li>GitHub Pages</li></ul>
+        <div class="links"><a href="https://github.com/Stare-world/Stare-world.github.io" target="_blank" rel="noopener">仓库 ↗</a></div>
+      </div>
+    </article>
+
+    <article class="row archive">
+      <span class="no">10</span>
+      <div class="body">
+        <h3>acapp<span class="type">存档</span></h3>
+        <p>“learn to develop” 的早期练习仓库，只有 README，保留作为起点记录。</p>
+        <ul class="tags"><li>存档</li></ul>
+        <div class="links"><a href="https://github.com/Stare-world/acapp" target="_blank" rel="noopener">仓库 ↗</a></div>
+      </div>
+    </article>
+  </section>
+
+  <footer>
+    <span>Stare-world · 项目索引 · <span id="year">2026</span></span>
+    <span>最后更新：<span id="updated">2026-12-03</span></span>
+  </footer>
+</div>
+
+<script>
+  document.querySelectorAll('.row').forEach((row, i) => {
+    const no = row.querySelector('.no');
+    if (no) no.textContent = String(i + 1).padStart(2, '0');
+  });
+  const count = document.querySelectorAll('.group .row').length;
+  document.getElementById('count').textContent = count;
+  document.getElementById('updated').textContent = new Date().toISOString().slice(0, 10);
+</script>
+</body>
+</html>
