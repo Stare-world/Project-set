@@ -26,5 +26,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+      - name: 等待产物注册（规避 GitHub 产物接口延迟）
+        run: sleep 20
       - id: deployment
         uses: actions/deploy-pages@v4
